@@ -13,6 +13,7 @@
 6. Review your poster, then click **Share** and download the file as PDF.
 
 ## Result Check
-1. Open the exported PDF.
-2. Check that all event information is accurate and the layout looks complete.
-3. If the poster displays properly, you have completed the task successfully.
+1. Open the exported PDF from your Downloads folder.
+2. Read the headline and the event time in the PDF, and confirm both match what you typed on the poster.
+3. Confirm the layout is complete: no text is cut off at the edge of the page and no placeholder text remains.
+4. If all three checks pass, the file is ready to print or to attach to a message.
