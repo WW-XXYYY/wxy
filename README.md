@@ -55,7 +55,12 @@ canva-final-project/
 
 1.  write `docs/create-poster.md` and test it on a free account with a real club event.
 2.  add the resize and export pages, then run the three pages end to end as one workflow.
-3.  collect tester notes, write the FAQ, and freeze screenshots so the pages match the current Canva interface.
+3.  collect tester notes and freeze screenshots so the pages match the current Canva interface.
+
+## 6. Navigation
+
+- [Quick start: create a student event poster](Quick%20start.md)
+- [FAQ: three short answers about accounts, resizing and PDF export](faq.md)
 
 Reference: Canva Help Center — Create a design (https://www.canva.com/help/create-designs/)
 I placed prerequisites at the start so readers can confirm they meet all requirements before beginning.
