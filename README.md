@@ -18,49 +18,54 @@
 
 ## 2. Document plan
 
-| #   | Document (in `docs/`) | Question it answers                                             | Length             | Status             |
-| --- | --------------------- | --------------------------------------------------------------- | ------------------ | ------------------ |
-| 1   | `index.md`            | What can I do with this guide, and which page do I need?        | 250 words          | done (this README) |
-| 2   | `create-poster.md`    | How do I get from a blank account to a poster with my own text? | 700–900 words      | drafting           |
-| 3   | `resize-and-post.md`  | How do I turn the poster into a post for WeChat or Instagram?   | 500–600 words      | planned            |
-| 4   | `export-and-share.md` | How do I hand the poster to a printer or a club advisor?        | 450–550 words      | planned            |
-| 5   | `troubleshooting.md`  | Why is my text overflowing, or my PDF blurry?                   | 300–400 words, FAQ | planned            |
+| #   | Document            | Question it answers                                                       | Length            | Status                     |
+| --- | ------------------- | ------------------------------------------------------------------------- | ----------------- | -------------------------- |
+| 1   | `README.md`         | What is the project, and which page do I need?                            | 250 words         | done                       |
+| 2   | `Quick start.md`    | How do I create a poster from a template and export it as a PDF?          | 250 words         | done, reviewed 2026-12-26  |
+| 3   | `user-guide.md`     | How do I export a social version and send a view-only link?               | 450 words         | done                       |
+| 4   | `faq.md`            | Do I need Pro, can I resize, which PDF should I send?                     | 3 answers         | done, merged in PR #1      |
+| 5   | `AGENTS.md`         | What may an AI editor change in this project, and what must it leave?     | 9 rules           | done                       |
+| 6   | `review-report.md`  | What was reviewed, decided, checked, and left untested?                   | 4 sections        | done                       |
 
 **Structure of each task page.** Purpose and when to use it → what you need before you start → numbered steps → result check → one short troubleshooting note. Readers can enter at any page; each page repeats the two or three prerequisites it needs instead of sending the reader back to a previous page.
 
-**Content rules carried over from the Chapter 2 edit** (see `practice/documentation-edit.md`): imperative steps, one verb per control type (click a button, select an option), exact UI labels in quotes, optional actions marked "(Optional)", results written as testable checks instead of "the task is completed successfully". Screenshots are cropped to the area under discussion and captioned with the step number.
+**Content rules carried over from the Chapter 2 edit** (see `A_Documentation_Edit.md`): imperative steps, one verb per control type (click a button, select an option), exact UI labels in quotes, optional actions marked "(Optional)", results written as testable checks instead of "the task is completed successfully". Screenshots are cropped to the area under discussion and captioned with the step number.
 
-**Test plan.** Each page is written against a free account while doing the task, then re-run by one classmate who has never opened Canva. Any step where the tester hesitates gets rewritten before the page is marked done.
+**Test plan.** Each page should be run in a free account while doing the task, then re-run by one classmate who has never opened Canva; any step where the tester hesitates gets rewritten. The poster task and the sharing task have not yet been run in a live account after the Session 8 revision, which is recorded under Limits in `review-report.md`.
 
 ## 3. Tool choice
 
-Canva is chosen because its template-first editor lets a non-designer produce a printable poster in one sitting, and the same file can be resized and exported without leaving the browser. GitHub is used only to host and version the documentation: Markdown keeps every page reviewable in a pull request, and `practice/` keeps the earlier tutorial as evidence of the writing standard. Word or Google Docs would have been simpler to type in, but neither shows a reader the change history of a page nor lets a classmate comment on a single line.
+Canva is chosen because its template-first editor lets a non-designer produce a printable poster in one sitting, and the same file can be resized and exported without leaving the browser. GitHub is used only to host and version the documentation: Markdown keeps every page reviewable in a pull request, and `A_Documentation_Edit.md` keeps the earlier tutorial as evidence of the writing standard. Word or Google Docs would have been simpler to type in, but neither shows a reader the change history of a page nor lets a classmate comment on a single line.
 
 ## 4. Repository layout
 
 ```
-canva-final-project/
-├── README.md                 proposal, document plan, tool rationale
-├── docs/                     task pages, one file per task (planned)
-│   ├── create-poster.md
-│   ├── resize-and-post.md
-│   ├── export-and-share.md
-│   └── troubleshooting.md
-└── practice/                 earlier GitHub tutorial, kept unchanged
-    ├── chapter2-create-private-repo.md
-    └── documentation-edit.md
+wxy/
+├── README.md                project, document plan, navigation
+├── Quick start.md           core task: poster from a template, PDF export
+├── user-guide.md            related tasks: PNG for social, view-only link
+├── faq.md                   three answers with sources and scope
+├── AGENTS.md                instructions for an AI editor
+├── review-report.md         AI review, decisions, checks, limits
+├── A_Documentation_Edit.md  six style rules and the revised Chapter 2 guide
+├── Practice.md              the original Chapter 2 tutorial
+├── Project Proposal Canva.md
+└── canvaproject.zip         earlier project bundle
 ```
 
-## 5. Next steps
+## 5. Remaining checks
 
-1.  write `docs/create-poster.md` and test it on a free account with a real club event.
-2.  add the resize and export pages, then run the three pages end to end as one workflow.
-3.  collect tester notes and freeze screenshots so the pages match the current Canva interface.
+1.  run the Quick start and the user guide once in a live free account, and record the result in `review-report.md`.
+2.  correct any interface label that moved, then re-check the five links in section 6.
+3.  add a screenshot to an `assets/` folder only when a step genuinely needs one; the current pages are written to work without images.
 
 ## 6. Navigation
 
 - [Quick start: create a student event poster](Quick%20start.md)
+- [User guide: a social version and a view-only link](user-guide.md)
 - [FAQ: three short answers about accounts, resizing and PDF export](faq.md)
+- [AGENTS.md: AI editing instructions](AGENTS.md)
+- [Review report: AI review, decisions, checks and limits](review-report.md)
 
 Reference: Canva Help Center — Create a design (https://www.canva.com/help/create-designs/)
 I placed prerequisites at the start so readers can confirm they meet all requirements before beginning.
