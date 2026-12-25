@@ -14,15 +14,17 @@ Two free-plan limits can stop the task. Premium elements, marked with a crown ic
 
 **Evidence.** Canva Help Center, "Watermarks or Canva logos are on my design": https://www.canva.com/en_au/help/watermarks-design/
 
+**Scope.** Canva web editor, free personal account. The template, element and storage figures are the ones Canva publishes on its pricing page and change over time.
+
 ## 2. Can I resize the poster into a WeChat or Instagram post on the free plan?
 
-**Answer.** No. Resize (Magic Resize) is available on Pro, Business, Enterprise, Education, Higher education, Nonprofits and Teams plans only. On those plans each resize also counts against the account's monthly AI usage limit.
+**Answer.** No. Resize (Magic Resize) is available on Pro, Business, Enterprise, Education, Higher education, Nonprofits and Teams plans only, so a Canva for Education student account already includes it. On the paid plans each resize also counts against the account's monthly AI usage limit.
 
 **What to do.** Create a second design at the size you need instead: on the Canva homepage choose Custom size, then enter 1080 × 1080 px for a square post or 1080 × 1920 px for a story. Copy the poster elements into the new design and place them again by hand. Canva accepts custom sizes from 40 × 40 px to 8000 × 3125 px.
 
 **Evidence.** Canva Help Center, "Resize designs and size limits": https://www.canva.com/help/resize/
 
-**Scope.** A student account on Canva for Education already includes Resize, so confirm the plan badge on the account before using the manual route.
+**Scope.** Canva web editor; the manual route applies to a free personal account that has no Resize button.
 
 ## 3. Which PDF should I send to the printer, and why does my export look blurry?
 
@@ -31,3 +33,5 @@ Two free-plan limits can stop the task. Premium elements, marked with a crown ic
 **What to do.** Select Share, then Download, then PDF, then the Print preset. Turn on Crop marks and bleed if the print shop asks for them. Replace any image that looks pixelated at 100% zoom, then export again. CMYK colour output is a paid-plan option; a free account exports RGB, which campus printers normally accept.
 
 **Evidence.** Canva Help Center, "Download file types": PDF Standard 96 dpi, PDF Print 300 dpi with bleed, crop marks and colour profile, https://www.canva.com/zh_hk/help/download-file-types/
+
+**Scope.** Canva web editor, free personal account. A print shop may set its own file requirements, so confirm them before the run.
